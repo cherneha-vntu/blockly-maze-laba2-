@@ -21,7 +21,200 @@ The following algorithm was used to solve the maze:
 
 ## Solutions
 
-All 10 levels were completed successfully. See the screenshots in the `assets/` folder for reference.
+All 10 levels were completed successfully.
+
+<table>
+<tr>
+<td><strong>Level 1</strong></td>
+<td><img src="assets/level1.png" width="400"></td>
+<td>
+
+```js
+moveForward();
+moveForward();
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 2</strong></td>
+<td><img src="assets/level2.png" width="400"></td>
+<td>
+
+```js
+moveForward();
+turnRight();
+moveForward();
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 3</strong></td>
+<td><img src="assets/level3.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  moveForward();
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 4</strong></td>
+<td><img src="assets/level4.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  moveForward();
+  turnRight();
+  moveForward();
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 5</strong></td>
+<td><img src="assets/level5.png" width="400"></td>
+<td>
+
+```js
+moveForward();
+moveForward();
+turnRight();
+while (notDone()) {
+  moveForward();
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 6</strong></td>
+<td><img src="assets/level6.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  turnLeft();
+  moveForward();
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 7</strong></td>
+<td><img src="assets/level7.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  if (isPathForward()) {
+    moveForward();
+  }
+  if (isPathLeft()) {
+    turnLeft();
+    moveForward();
+  }
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 8</strong></td>
+<td><img src="assets/level8.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  if (isPathForward()) {
+    moveForward();
+  }
+  if (isPathLeft()) {
+    turnLeft();
+  }
+  if (isPathRight()) {
+    turnRight();
+  }
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 9</strong></td>
+<td><img src="assets/level9.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  if (isPathForward()) {
+    moveForward();
+  } else if (isPathLeft()) {
+    turnLeft();
+  } else {
+    turnRight();
+  }
+}
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Level 10</strong></td>
+<td><img src="assets/level10.png" width="400"></td>
+<td>
+
+```js
+while (notDone()) {
+  if (isPathForward()) {
+    moveForward();
+  } else if (isPathLeft()) {
+    turnLeft();
+    moveForward();
+  } else {
+    turnRight();
+    moveForward();
+  }
+}
+```
+
+</td>
+</tr>
+</table>
 
 ## Contributing
 
