@@ -36,9 +36,6 @@ moveForward();
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 2</strong></td>
 <td><img src="assets/level2.png" width="400"></td>
@@ -52,9 +49,6 @@ moveForward();
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 3</strong></td>
 <td><img src="assets/level3.png" width="400"></td>
@@ -68,9 +62,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 4</strong></td>
 <td><img src="assets/level4.png" width="400"></td>
@@ -86,9 +77,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 5</strong></td>
 <td><img src="assets/level5.png" width="400"></td>
@@ -105,9 +93,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 6</strong></td>
 <td><img src="assets/level6.png" width="400"></td>
@@ -122,9 +107,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 7</strong></td>
 <td><img src="assets/level7.png" width="400"></td>
@@ -144,9 +126,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 8</strong></td>
 <td><img src="assets/level8.png" width="400"></td>
@@ -168,9 +147,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 9</strong></td>
 <td><img src="assets/level9.png" width="400"></td>
@@ -190,9 +166,6 @@ while (notDone()) {
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr>
 <td><strong>Level 10</strong></td>
 <td><img src="assets/level10.png" width="400"></td>
